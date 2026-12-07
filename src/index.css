@@ -23,11 +23,9 @@
     text-align: center;
 }
 
-
 label {
     display: block;
     margin: 15px 0 8px;
-
 }
 
 input, select {
@@ -60,7 +58,7 @@ input, select {
     margin-top: 20px;
 }
 .convert-btn:hover {
-    background-color:#eff6ff ;
+    background-color:#81b5fa ;
 
 }
 .overall {
